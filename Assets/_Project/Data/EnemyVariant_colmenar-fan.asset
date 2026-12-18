@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4945ef585870c144b92163312bf3fd8d, type: 3}
+  m_Name: EnemyVariant_colmenar-fan
+  m_EditorClassIdentifier: BulletCrypt.Data::BulletCrypt.Data.EnemyData
+  id: colmenar-fan
+  displayName: "Colmenar de Cera \xB7 Abanico"
+  kind: 2
+  sectorId: colmenar
+  hp: 36
+  radius: 0.38
+  speed: 1.7249999
+  contactDamage: 10
+  telegraphTime: 0.6
+  attackInterval: 2.43
+  chargeSpeed: 0
+  chargeTime: 0
+  chargeRange: 0
+  recoverTime: 0
+  projectileDamage: 8
+  projectileSpeed: 6.2999997
+  projectileRadius: 0.133
+  projectileLife: 3
+  spreadDeg: 61.600002
+  preferredMinDistance: 5
+  preferredMaxDistance: 7
+  pellets: 5
+  tint: {r: 1, g: 0.75, b: 0.25, a: 1}
+  leavesHotZone: 0
+  hotZoneRadius: 0
+  hotZoneDamagePerSec: 0
+  hotZoneTelegraphTime: 0
+  hotZoneActiveTime: 0

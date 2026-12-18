@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4945ef585870c144b92163312bf3fd8d, type: 3}
+  m_Name: EnemyVariant_colmenar-chaser
+  m_EditorClassIdentifier: BulletCrypt.Data::BulletCrypt.Data.EnemyData
+  id: colmenar-chaser
+  displayName: "Colmenar de Cera \xB7 Perseguidor"
+  kind: 0
+  sectorId: colmenar
+  hp: 28
+  radius: 0.33249998
+  speed: 2.645
+  contactDamage: 10
+  telegraphTime: 0.45
+  attackInterval: 1.26
+  chargeSpeed: 7.82
+  chargeTime: 0.38
+  chargeRange: 3.2
+  recoverTime: 0.6
+  projectileDamage: 0
+  projectileSpeed: 0
+  projectileRadius: 0
+  projectileLife: 0
+  spreadDeg: 0
+  preferredMinDistance: 0
+  preferredMaxDistance: 0
+  pellets: 0
+  tint: {r: 1, g: 0.75, b: 0.25, a: 1}
+  leavesHotZone: 0
+  hotZoneRadius: 0
+  hotZoneDamagePerSec: 0
+  hotZoneTelegraphTime: 0
+  hotZoneActiveTime: 0

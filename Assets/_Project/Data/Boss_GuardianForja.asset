@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 691219ecaef2acc419d209c6d5c362a9, type: 3}
+  m_Name: Boss_GuardianForja
+  m_EditorClassIdentifier: BulletCrypt.Data::BulletCrypt.Data.BossData
+  id: guardian-forja
+  displayName: "Guardi\xE1n de la Forja Hundida"
+  maxHp: 900
+  radius: 0.7
+  speed: 1.6
+  contactDamage: 18
+  attackInterval: 2.4
+  phase2Threshold: 0.5
+  phase2SpeedMultiplier: 1.25
+  phase2AttackIntervalMultiplier: 0.75
+  chargeTelegraphTime: 0.7
+  chargeSpeed: 9
+  chargeTime: 0.55
+  chargeDamage: 22
+  stunDuration: 2.2
+  stunDamageTakenMultiplier: 1.5
+  fanTelegraphTime: 0.6
+  fanPellets: 7
+  fanSpreadDeg: 84
+  fanProjectileDamage: 10
+  fanProjectileSpeed: 5.5
+  fanProjectileRadius: 0.15
+  fanProjectileLife: 3
+  summonTelegraphTime: 0.8
+  summonCount: 2
+  summonCountPhase2: 3
+  summonMaxAlive: 4
+  summonEnemyId: chaser
+  hotZoneCount: 3
+  hotZoneRadius: 1.4
+  hotZoneDamagePerSec: 12
+  hotZoneTelegraphTime: 0.9
+  hotZoneActiveTime: 3.5
+  hotZoneInterval: 4.5
+  ratCoinDrop: 50

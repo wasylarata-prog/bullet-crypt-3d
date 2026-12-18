@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 691219ecaef2acc419d209c6d5c362a9, type: 3}
+  m_Name: Boss_Tollan
+  m_EditorClassIdentifier: BulletCrypt.Data::BulletCrypt.Data.BossData
+  id: tollan-yunque
+  displayName: Tollan, el Yunque
+  maxHp: 850
+  radius: 0.84000003
+  speed: 1.5
+  contactDamage: 18
+  attackInterval: 2.3
+  phase2Threshold: 0.55
+  phase2SpeedMultiplier: 1.2
+  phase2AttackIntervalMultiplier: 0.78
+  chargeTelegraphTime: 0.75
+  chargeSpeed: 8.5
+  chargeTime: 0.55
+  chargeDamage: 22
+  stunDuration: 2
+  stunDamageTakenMultiplier: 1.5
+  fanTelegraphTime: 0.65
+  fanPellets: 7
+  fanSpreadDeg: 84
+  fanProjectileDamage: 10
+  fanProjectileSpeed: 5.5
+  fanProjectileRadius: 0.15
+  fanProjectileLife: 3
+  summonTelegraphTime: 0.9
+  summonCount: 2
+  summonCountPhase2: 2
+  summonMaxAlive: 2
+  summonEnemyId: chaser
+  hotZoneCount: 3
+  hotZoneRadius: 1.4
+  hotZoneDamagePerSec: 12
+  hotZoneTelegraphTime: 0.9
+  hotZoneActiveTime: 3.5
+  hotZoneInterval: 4.5
+  ratCoinDrop: 50

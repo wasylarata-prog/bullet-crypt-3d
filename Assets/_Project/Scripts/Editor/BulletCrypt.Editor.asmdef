@@ -1,0 +1,33 @@
+{
+    "allowUnsafeCode":  false,
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "excludePlatforms":  [
+
+                         ],
+    "includePlatforms":  [
+                             "Editor"
+                         ],
+    "name":  "BulletCrypt.Editor",
+    "noEngineReferences":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "references":  [
+                       "BulletCrypt.Core",
+                       "BulletCrypt.Data",
+                       "BulletCrypt.Input",
+                       "BulletCrypt.Gameplay",
+                       "BulletCrypt.Presentation",
+                       "UnityEngine.UI",
+                       "Unity.RenderPipelines.Universal.Runtime",
+                       "Unity.RenderPipelines.Core.Runtime"
+                   ],
+    "rootNamespace":  "BulletCrypt.Editor",
+    "versionDefines":  [
+
+                       ]
+}

@@ -1,0 +1,30 @@
+{
+    "allowUnsafeCode": false,
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "excludePlatforms": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "name": "BulletCrypt.Tests.EditMode",
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "references": [
+        "BulletCrypt.Core",
+        "BulletCrypt.Data",
+        "BulletCrypt.Gameplay",
+        "BulletCrypt.Input",
+        "BulletCrypt.Presentation",
+        "BulletCrypt.Editor"
+    ],
+    "rootNamespace": "BulletCrypt.Tests.EditMode",
+    "versionDefines": []
+}

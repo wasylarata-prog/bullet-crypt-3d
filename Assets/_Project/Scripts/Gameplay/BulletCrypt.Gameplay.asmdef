@@ -1,0 +1,1 @@
+{"allowUnsafeCode":false,"autoReferenced":true,"defineConstraints":[],"excludePlatforms":[],"includePlatforms":[],"name":"BulletCrypt.Gameplay","noEngineReferences":false,"overrideReferences":false,"precompiledReferences":[],"references":["BulletCrypt.Core","BulletCrypt.Data","BulletCrypt.Input"],"rootNamespace":"BulletCrypt.Gameplay","versionDefines":[]}

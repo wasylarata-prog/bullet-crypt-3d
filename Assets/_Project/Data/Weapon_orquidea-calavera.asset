@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f5328dd4280220458fcdcbe5fdf3dd1, type: 3}
+  m_Name: Weapon_orquidea-calavera
+  m_EditorClassIdentifier: BulletCrypt.Data::BulletCrypt.Data.WeaponData
+  id: orquidea-calavera
+  displayName: "Orqu\xEDdea Calavera"
+  kind: 0
+  damage: 4
+  interval: 0.125
+  energyCost: 1.5
+  projectileSpeed: 13
+  projectileRadius: 0.16
+  projectileLife: 0.42307693
+  spreadDeg: 40
+  range: 5.5
+  arcDeg: 0
+  pellets: 1
+  mode: 7
+  tags: 32
+  isRelic: 0
+  miniBossId: 
+  sectorBias: 3

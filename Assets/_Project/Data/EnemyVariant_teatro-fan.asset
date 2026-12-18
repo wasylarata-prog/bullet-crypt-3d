@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4945ef585870c144b92163312bf3fd8d, type: 3}
+  m_Name: EnemyVariant_teatro-fan
+  m_EditorClassIdentifier: BulletCrypt.Data::BulletCrypt.Data.EnemyData
+  id: teatro-fan
+  displayName: "Teatro Hundido \xB7 Abanico"
+  kind: 2
+  sectorId: teatro
+  hp: 38
+  radius: 0.4
+  speed: 1.6500001
+  contactDamage: 10.5
+  telegraphTime: 0.6
+  attackInterval: 2.565
+  chargeSpeed: 0
+  chargeTime: 0
+  chargeRange: 0
+  recoverTime: 0
+  projectileDamage: 8.4
+  projectileSpeed: 6
+  projectileRadius: 0.14
+  projectileLife: 3
+  spreadDeg: 61.600002
+  preferredMinDistance: 5
+  preferredMaxDistance: 7
+  pellets: 5
+  tint: {r: 0.85, g: 0.35, b: 0.45, a: 1}
+  leavesHotZone: 0
+  hotZoneRadius: 0
+  hotZoneDamagePerSec: 0
+  hotZoneTelegraphTime: 0
+  hotZoneActiveTime: 0
